@@ -7,3 +7,4 @@ FlavorPHP 2.0 aims to empower its users to rapidly develop web applications in a
 ## Contents
 
 * [[Custom Routing|Custom-Routing]]
+* [[Multi Applications|Multi-Applications]]
